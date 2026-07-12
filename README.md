@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm Vaibhavi Jain 👋
 
-<!--
-**VaibuJain/VaibuJain** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. Bioinformatics | Research Assistant
 
-Here are some ideas to get you started:
+## Research Interests
+- Computational Genomics
+- Multi-omics
+- Cancer Genomics
+- Neurogenomics
+- Drug Discovery
+- AI in Healthcare
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Python
+- R
+- Linux
+- RNA-seq
+- Ribo-seq
+- WGS
+- Nanopore
+- Molecular Docking
+- Molecular Dynamics
+- Azure
+
+## Current Projects
+- Microproteins in Pediatric Medulloblastoma
+- ncRNA Analysis in Spinal Cord Astrocytoma
+- Epigenomics for Precision Medicine
+
+## Publications
+- NLP-Based Knowledge Extraction from Charak Samhita
+- Oxford Nanopore Epigenetic Analysis for Glioblastoma
+
+## Contact
+LinkedIn
+Email
