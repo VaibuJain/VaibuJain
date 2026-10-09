@@ -32,5 +32,6 @@ M.Sc. Bioinformatics | Research Assistant
 - Oxford Nanopore Epigenetic Analysis for Glioblastoma
 
 ## Contact
-LinkedIn
-Email
+Email:vaibhavijain00@gmail.com
+
+
